@@ -1,17 +1,28 @@
-# Hi there 👋 I'm Jorge Vargas
+<!--
+Review this page after: a role change, a new plugin release, a new or expiring certification, or a talk.
+Last reviewed: 2026-12-01
+-->
 
-## Who am I?
+# Jorge Vargas
 
-- 💻 Presently serving as a Senior Node.js Developer.
-- ☁️ Enthusiastic AWS cloud developer.
-- 📚 Committed to perpetual learning in JavaScript.
-- 💬 Ask me about Fastify.js and Vue.js.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/jevargaslarrota/)
+Senior backend engineer: Node.js + TypeScript on AWS and Google Cloud (both certified).
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/jorgevrgs1?label=Follow)](https://twitter.com/jorgevrgs1)
-[![Linkedin: jevargaslarrota](https://img.shields.io/badge/-jevargaslarrota-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jevargaslarrota/)](https://www.linkedin.com/in/jevargaslarrota/)
-[![GitHub followers](https://img.shields.io/github/followers/jorgevrgs?label=Follow&style=social)](https://github.com/jorgevrgs)
-[![Stack Overflow](https://img.shields.io/badge/-Stack%20Overflow-222222?style=flat-square&logo=stack-overflow&&link=https://stackoverflow.com/users/6222600/jorge-vargas)](https://stackoverflow.com/users/6222600/jorge-vargas)
+I wrote code long before AI. Today Claude Code, Cursor, and Devin are part of my daily work, and what drives me hasn't changed: solving the problem.
+
+## Open source
+
+- [fastify-standard-schema](https://github.com/jorgevrgs/fastify-standard-schema): Standard Schema serialization and validation plugin for Fastify.
+- [fastify-aws-powertools](https://github.com/jorgevrgs/fastify-aws-powertools): Fastify plugin for AWS Lambda Powertools for TypeScript.
+- [fastify-type-provider-yup](https://github.com/jorgevrgs/fastify-type-provider-yup): type provider, serializer, and validator compiler for Yup schemas in Fastify v4/v5.
+
+## Certifications
+
+- [AWS Certified Developer – Associate](https://www.credly.com/badges/fde89a7e-052b-451b-b6dd-3fb7e3c3dba0)
+- [Google Cloud Associate Cloud Engineer](https://www.credly.com/badges/b0e2bf13-4a1f-495f-8050-99341e50b070)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jevargaslarrota/) · [X](https://x.com/jorgevrgs1)
 
 ## Coding
 
